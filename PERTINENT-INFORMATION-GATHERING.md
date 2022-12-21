@@ -802,3 +802,8 @@ Sl no |Components or   parts used    Electrical     mechancial | Mechanism o
 </body>
 
 </html>
+ 
+| sl.no. | Article name | Article information | Article link |
+|--------|--------------|---------------------|--------------|
+|1|Design and construction of parcel wrapping system using Arduino|Ma Naing, Moe Myint Aung published in International journal of trend in scientific research and development Volume-3 Issue-5 August 2019| https://zenodo.org/record/3589811#.Y6MlEqRN1Px |
+|2| Automatic Packing System| Prof. S.B.Mandlik published in International journal of scientific research in science, engineering and technology volume-8 issue-3 May-June 2021| https://doi.org/10.32628/IJSRSET218349 |
