@@ -1,6 +1,7 @@
  ##  7 .1 circuit diagram 
 
-![Screenshot (23)](https://user-images.githubusercontent.com/119524523/212626618-74cc10e2-c2cd-4703-90fe-68d079a5a88a.png)
+![circuit diagram](https://user-images.githubusercontent.com/119524523/213268477-d59bf86c-3cd5-483f-b7fe-6c78846518f0.png)
+
 
 ##7.2 Bill of materials
 
