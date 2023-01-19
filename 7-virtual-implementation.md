@@ -9,5 +9,6 @@
 
 ## 7.3 Flow chart
 
+![flow chart expo](https://user-images.githubusercontent.com/119520907/213346583-73021679-0ddf-4696-bc30-7783eb838876.png)
 
 
