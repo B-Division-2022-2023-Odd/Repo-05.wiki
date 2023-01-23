@@ -21,6 +21,15 @@
 
 ## 7.4 3rd model
 
+![image](https://user-images.githubusercontent.com/119524523/213988320-9ba0674f-00ed-414c-b4cf-294dd8507002.png)
+
+![Uploading image.png…]()
+
+
+
+
+
+
 
 
 
