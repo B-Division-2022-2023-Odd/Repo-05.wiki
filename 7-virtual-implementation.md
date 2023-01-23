@@ -1,6 +1,13 @@
  ##  7 .1 circuit diagram 
 
-![new circiut 2](https://user-images.githubusercontent.com/119524523/213502851-08b6da7f-9d4a-4a01-8b9e-4690d923a47f.png)
+![WhatsApp Image 2023-01-23 at 12 40 36](https://user-images.githubusercontent.com/119524523/213983640-97970fab-8027-4096-8376-5cd1483496de.jpg)
+
+![WhatsApp Image 2023-01-23 at 12 40 38](https://user-images.githubusercontent.com/119524523/213983685-37015214-92a7-45bd-812d-2c35bc98c51a.jpg)
+
+![WhatsApp Image 2023-01-23 at 10 41 12](https://user-images.githubusercontent.com/119524523/213983781-15e68205-d7ff-46b1-bee7-82e758c04775.jpg)
+
+
+
 
 
 ## 7.2 Bill of materials
@@ -10,6 +17,14 @@
 
 ## 7.3 Flow chart
 
-![flow chart expo](https://user-images.githubusercontent.com/119520907/213346583-73021679-0ddf-4696-bc30-7783eb838876.png)
+![WhatsApp Image 2023-01-23 at 10 41 56](https://user-images.githubusercontent.com/119524523/213984001-73d0af4f-43af-46db-a22a-7dd8af3b1eca.jpg)
+
+## 7.4 3rd model
+
+
+
+
+
+
 
 
