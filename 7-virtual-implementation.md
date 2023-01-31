@@ -20,6 +20,10 @@
 ## 7.3 Flow chart
 
 ![WhatsApp Image 2023-01-23 at 10 41 56](https://user-images.githubusercontent.com/119524523/213984001-73d0af4f-43af-46db-a22a-7dd8af3b1eca.jpg)
+## 7.3.1 Flow Chart of IR Sensor
+![ir sensors flowchart](https://user-images.githubusercontent.com/119520907/215805544-eb9a0db8-2f3a-4b82-8406-913317c3031c.png)
+## 7.3.2 Flow Chart of DC Motor
+![DC motor flowchart](https://user-images.githubusercontent.com/119520907/215805852-57f7b0c0-eef0-42c0-89cb-f00eb9073f1d.png)
 
 ## 7.4 3rd model
 
