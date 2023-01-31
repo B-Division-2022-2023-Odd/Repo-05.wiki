@@ -14,8 +14,8 @@
 
 ## 7.2 Bill of materials
 
+![WhatsApp Image 2023-01-31 at 16 17 00](https://user-images.githubusercontent.com/119524523/215744699-e4adb7e3-a2bd-4639-a6bd-1122da0202a8.jpg)
 
-![WhatsApp Image 2023-01-19 at 11 05 17](https://user-images.githubusercontent.com/119524523/213503631-4e4a0879-4c10-4505-ae5b-385721041dc9.jpg)
 
 ## 7.3 Flow chart
 
