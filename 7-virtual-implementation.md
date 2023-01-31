@@ -1,5 +1,6 @@
  ##  7 .1 circuit diagram 
 
+![image](https://user-images.githubusercontent.com/119524523/215744342-87804244-3558-4036-8db0-239aae7cf463.png)
 
 
 ![dc motor dia](https://user-images.githubusercontent.com/119524523/215743953-c9761466-a3ea-4d87-8029-7910ac34a25c.png)
@@ -24,7 +25,7 @@
 
 ![image](https://user-images.githubusercontent.com/119524523/213988320-9ba0674f-00ed-414c-b4cf-294dd8507002.png)
 
-![Uploading image.png…]()
+
 
 
 
