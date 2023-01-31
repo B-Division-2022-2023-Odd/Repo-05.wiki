@@ -1,8 +1,9 @@
  ##  7 .1 circuit diagram 
 
-![WhatsApp Image 2023-01-23 at 12 40 36](https://user-images.githubusercontent.com/119524523/213983640-97970fab-8027-4096-8376-5cd1483496de.jpg)
 
-![WhatsApp Image 2023-01-23 at 12 40 38](https://user-images.githubusercontent.com/119524523/213983685-37015214-92a7-45bd-812d-2c35bc98c51a.jpg)
+
+![dc motor dia](https://user-images.githubusercontent.com/119524523/215743953-c9761466-a3ea-4d87-8029-7910ac34a25c.png)
+
 
 ![WhatsApp Image 2023-01-23 at 10 41 12](https://user-images.githubusercontent.com/119524523/213983781-15e68205-d7ff-46b1-bee7-82e758c04775.jpg)
 
