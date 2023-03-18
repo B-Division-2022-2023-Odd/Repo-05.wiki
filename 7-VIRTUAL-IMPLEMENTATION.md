@@ -29,6 +29,9 @@
 
 ![image](https://user-images.githubusercontent.com/119524523/213988320-9ba0674f-00ed-414c-b4cf-294dd8507002.png)
 
+
+## 7.5 3rd modelling of individual parts
+
 ![image](https://user-images.githubusercontent.com/119524523/215748613-392746cc-fc8f-4ce8-bfce-df69a3093316.png)
 
 ![Screenshot (38)](https://user-images.githubusercontent.com/119524523/215749226-4fc013b7-3ad9-4cec-9e61-5b44d03d3f2f.png)
